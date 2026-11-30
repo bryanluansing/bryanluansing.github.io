@@ -3,59 +3,82 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Bryan Luansing</title>
-  <meta name="description" content="Bryan Luansing's personal page.">
-  <link rel="icon" href="data:,">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; font-src 'self'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+  <title>bryan JL</title>
+  <meta name="description" content="Bryan Jerome Luansing's personal site.">
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" href="avatar.webp" type="image/webp">
+  <link rel="preload" href="oswald.woff2" as="font" type="font/woff2" crossorigin>
   <style>
+    @font-face {
+      font-family: "Oswald";
+      src: url("oswald.woff2") format("woff2");
+      font-weight: 500;
+      font-display: swap;
+    }
     :root {
-      color-scheme: light dark;
-      --bg: #fdfdfc;
-      --text: #1f1f1f;
-      --muted: #6b6b6b;
-      --link: #1a5fb4;
+      --bg: #ffffff;
+      --text: #111111;
+      --muted: #666666;
     }
     @media (prefers-color-scheme: dark) {
       :root {
-        --bg: #161616;
-        --text: #eaeaea;
-        --muted: #9a9a9a;
-        --link: #8ab4f8;
+        --bg: #000000;
+        --text: #eeeeee;
+        --muted: #999999;
       }
+      .avatar { filter: invert(1); }
     }
     body {
       margin: 0;
       min-height: 100vh;
       display: flex;
+      flex-direction: column;
       align-items: center;
       justify-content: center;
       background: var(--bg);
       color: var(--text);
       font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
       line-height: 1.6;
+      text-align: center;
     }
     main {
-      max-width: 34rem;
       padding: 2rem 1.5rem;
     }
+    .avatar {
+      display: block;
+      width: 160px;
+      height: 160px;
+      margin: 0 auto 1rem;
+    }
     h1 {
-      font-size: 2rem;
-      font-weight: 600;
-      margin: 0 0 0.5rem;
+      font-family: "Oswald", system-ui, sans-serif;
+      font-weight: 500;
+      font-size: 2.5rem;
+      line-height: 1.2;
+      margin: 0;
+    }
+    .intro {
+      margin-top: 0.75rem;
     }
     p {
-      margin: 0 0 1rem;
-      color: var(--muted);
+      margin: 0;
     }
-    a {
-      color: var(--link);
+    footer {
+      padding: 1.5rem;
+      font-size: 0.85rem;
+      color: var(--muted);
     }
   </style>
 </head>
 <body>
   <main>
-    <h1>Bryan Luansing</h1>
-    <p>Hi, I'm Bryan. This page is new, so more is coming soon.</p>
-    <!-- Bio, links and contact go here later -->
+    <img src="avatar.webp" alt="Black and white stylized illustration of a person in profile wearing glasses and a collared shirt" class="avatar" width="160" height="160">
+    <h1>bryan JL</h1>
+    <p class="intro">Hi, I'm Bryan, and this is my site.</p>
   </main>
+  <footer>
+    <p>&copy; Bryan Jerome Luansing</p>
+  </footer>
 </body>
 </html>
